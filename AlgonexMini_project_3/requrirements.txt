@@ -1,0 +1,20 @@
+priyas_caffe/
+│
+├── app.py
+├── models/
+│   ├── order.py
+│   ├── menu.py
+│   └── enums.py
+├── services/
+│   ├── pricing_service.py
+│   ├── order_service.py
+│   └── validation_service.py
+├── storage/
+│   └── json_repository.py
+├── data/
+│   ├── menu.json
+│   ├── tax_config.json
+│   └── orders.json
+└── utils/
+    └── helpers.py
+qvy-tbsw-twr
